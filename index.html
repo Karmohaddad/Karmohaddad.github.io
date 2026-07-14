@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hand in Hand | Hoffnung Schenken</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Hand<span>in</span>Hand</a>
+            <ul class="nav-links">
+                <li><a href="#about">Über uns</a></li>
+                <li><a href="#events">Projekte</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Umschalten zwischen hellem und dunklem Modus">🌙</button>
+                <a href="#contact" class="nav-btn">Jetzt Spenden</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Gemeinsam verändern wir Leben</h1>
+            <p>Kleine Taten, große Wirkung. Helfen Sie uns, denjenigen eine Stimme zu geben, die nicht gehört werden.</p>
+            <a href="#about" class="hero-btn">Mehr erfahren</a>
+        </div>
+    </header>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>Wer wir sind & was wir tun</h2>
+                    <p>Seit über zehn Jahren setzt sich Hand in Hand für benachteiligte Gemeinschaften ein. Unsere Mission ist es, nachhaltige Unterstützung in den Bereichen Bildung, medizinische Versorgung und sauberes Trinkwasser zu leisten.</p>
+                    <p>Wir glauben fest daran, dass jeder Mensch das Recht auf ein Leben in Würde und Sicherheit hat. Durch die transparente Nutzung jeder Spende verändern wir Gemeinschaften von Grund auf.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h3>15K+</h3>
+                        <p>Unterstützte Menschen</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>120+</h3>
+                        <p>Erfolgreiche Projekte</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="events" class="events-section">
+        <div class="container">
+            <h2>Unsere aktuellen Events</h2>
+            <p class="section-subtitle">Scrollen Sie durch unsere kommenden Veranstaltungen und machen Sie mit.</p>
+            
+            <div class="slider-wrapper">
+                <div class="slider">
+                    <div class="slide" id="slide-1">
+                        <div class="slide-content">
+                            <h3>Spendenlauf 2026</h3>
+                            <p>Laufen für den guten Zweck. Jeder Kilometer bringt sauberes Trinkwasser für Schulen.</p>
+                            <span class="date">15. August 2026</span>
+                        </div>
+                    </div>
+                    <div class="slide" id="slide-2">
+                        <div class="slide-content">
+                            <h3>Charity Gala</h3>
+                            <p>Ein Abend voller Musik, Kunst und Geschichten unserer Erfolge. Alle Einnahmen fließen direkt in Bildungsprojekte.</p>
+                            <span class="date">05. September 2026</span>
+                        </div>
+                    </div>
+                    <div class="slide" id="slide-3">
+                        <div class="slide-content">
+                            <h3>Weihnachtsaktion</h3>
+                            <p>Bringen wir Freude in Familien, die es am meisten brauchen. Packen Sie mit uns Geschenkboxen.</p>
+                            <span class="date">12. Dezember 2026</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-nav">
+                    <a href="#slide-1"></a>
+                    <a href="#slide-2"></a>
+                    <a href="#slide-3"></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Kontaktieren Sie uns</h2>
+            <p class="section-subtitle">Haben Sie Fragen oder möchten Sie Partner werden? Schreiben Sie uns.</p>
+            
+            <div class="contact-grid">
+                <form class="contact-form" action="#" method="POST">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ihr Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Ihre E-Mail-Adresse" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Ihre Nachricht..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Nachricht senden</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Hand in Hand e.V. Alle Rechte vorbehalten.</p>
+            <ul class="footer-links">
+                <li><a href="#">Impressum</a></li>
+                <li><a href="#">Datenschutz</a></li>
+            </ul>
+        </div>
+    </footer>
+    <button id="supportFloat" class="support-float" aria-label="Kontakt zum Support">?</button>
+    <button id="backToTop" class="back-to-top" aria-label="Zurück nach oben">⬆</button>
+<script src="script.js"></script>
+</body>
+</html>
